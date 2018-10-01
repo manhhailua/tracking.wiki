@@ -1,0 +1,3 @@
+VTP xin gửi thông báo xin lỗi đến Quý khách hàng. Để nâng cao chất lượng dịch vụ và cập nhật thêm các tính năng mới, tại ứng dụng Viettelpost xin tạm thời tắt chức năng Tiền hàng, toàn bộ sẽ hiển thị về 0đ. Trong thời gian này  Quý khách hàng có thể kiểm tra lại thông tin tài chính tại website : viettelpost.vn và thực hiện thanh toán đối soát nhận tiền cod bình thường đối với các đơn hàng đã giao thành công. Dự kiến đến **07/10/2018** chúng tôi sẽ hoàn tất cập nhật.
+
+Trân trọng!
